@@ -86,9 +86,10 @@ nav.scrolled .hamburger span{background:var(--teal-deep)}
 .about-photos .ph-main{border-radius:18px;box-shadow:0 18px 44px rgba(51,48,44,.18)}
 .about-photos .ph-float{position:absolute;width:46%;right:-12px;bottom:0;border-radius:14px;border:6px solid var(--cream);box-shadow:0 14px 34px rgba(51,48,44,.22)}
 .about-copy p{color:var(--ink-soft);margin-bottom:16px}
-.about-badges{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
-.badge{background:var(--teal-soft);color:var(--teal-deep);font-weight:800;font-size:.85rem;padding:8px 16px;border-radius:999px}
-.badge.pink{background:var(--pink-soft);color:var(--pink-deep)}
+.about-badges{display:flex;gap:26px;flex-wrap:wrap;margin-top:22px}
+.badge{position:relative;color:var(--teal-deep);font-weight:800;font-size:.92rem;letter-spacing:.02em}
+.badge:not(:last-child)::after{content:'\00B7';position:absolute;right:-15px;color:var(--pink-deep)}
+.badge.pink{color:var(--pink-deep)}
 
 /* FAVORITES */
 .favs{background:var(--pink-soft)}
@@ -133,12 +134,12 @@ nav.scrolled .hamburger span{background:var(--teal-deep)}
 .visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:46px}
 .loc-card{background:#fff;border-radius:20px;padding:38px 36px;box-shadow:0 12px 32px rgba(51,48,44,.1);border-top:6px solid var(--teal)}
 .loc-card.featured{border-top-color:var(--pink-deep)}
-.loc-tag{display:inline-block;background:var(--pink-soft);color:var(--pink-deep);font-weight:800;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;padding:5px 14px;border-radius:999px;margin-bottom:14px}
-.loc-card.featured .loc-tag{background:var(--pink-deep);color:#fff}
+.loc-tag{display:inline-block;color:var(--pink-deep);font-weight:800;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
+.loc-card.featured .loc-tag{color:var(--teal-deep)}
 .loc-card h3{font-size:1.5rem;color:var(--teal-deep);margin-bottom:16px}
 .loc-line{display:flex;gap:12px;margin-bottom:12px;color:var(--ink-soft)}
 .loc-line strong{color:var(--ink)}
-.loc-ico{font-size:1.05rem;line-height:1.6}
+.loc-lbl{flex-shrink:0;min-width:70px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:.72rem;color:var(--pink-deep);padding-top:4px}
 .loc-actions{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
 .btn-sm{padding:10px 22px;font-size:.88rem}
 
@@ -149,9 +150,9 @@ footer{background:var(--teal-deep);color:#d8e8e3;padding:60px 0 30px}
 .foot-brand img{width:64px;height:64px;border-radius:50%}
 .foot-brand .fb-name{font-family:'Playfair Display',serif;font-size:1.3rem;color:#fff}
 .foot-brand .fb-tag{font-family:'Dancing Script',cursive;color:var(--pink);font-size:1.15rem}
-.foot-social{display:flex;gap:14px}
-.foot-social a{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.12);color:#fff;text-decoration:none;font-weight:800;font-size:.8rem;transition:background .2s}
-.foot-social a:hover{background:var(--pink-deep)}
+.foot-social{display:flex;gap:24px}
+.foot-social a{color:#fff;text-decoration:none;font-weight:800;font-size:.92rem;letter-spacing:.02em;transition:color .2s}
+.foot-social a:hover{color:var(--pink)}
 .foot-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:22px;font-size:.85rem;color:#b9d2cb}
 .foot-bottom a{color:var(--pink);text-decoration:none}
 
@@ -212,8 +213,8 @@ footer{background:var(--teal-deep);color:#d8e8e3;padding:60px 0 30px}
 
 <div class="ticker" aria-hidden="true">
   <div class="ticker-track">
-    <span>Hecho con amor para ti <em>&hearts;</em></span><span>Organic Coffee <em>&hearts;</em></span><span>Sweet &amp; Savory Crepes <em>&hearts;</em></span><span>Chilaquiles <em>&hearts;</em></span><span>French Toast <em>&hearts;</em></span><span>Open Daily in Naperville 8am to 6pm <em>&hearts;</em></span>
-    <span>Hecho con amor para ti <em>&hearts;</em></span><span>Organic Coffee <em>&hearts;</em></span><span>Sweet &amp; Savory Crepes <em>&hearts;</em></span><span>Chilaquiles <em>&hearts;</em></span><span>French Toast <em>&hearts;</em></span><span>Open Daily in Naperville 8am to 6pm <em>&hearts;</em></span>
+    <span>Hecho con amor para ti <em>&middot;</em></span><span>Organic Coffee <em>&middot;</em></span><span>Sweet &amp; Savory Crepes <em>&middot;</em></span><span>Chilaquiles <em>&middot;</em></span><span>French Toast <em>&middot;</em></span><span>Open Daily in Naperville 8am to 6pm <em>&middot;</em></span>
+    <span>Hecho con amor para ti <em>&middot;</em></span><span>Organic Coffee <em>&middot;</em></span><span>Sweet &amp; Savory Crepes <em>&middot;</em></span><span>Chilaquiles <em>&middot;</em></span><span>French Toast <em>&middot;</em></span><span>Open Daily in Naperville 8am to 6pm <em>&middot;</em></span>
   </div>
 </div>
 
@@ -318,9 +319,9 @@ footer{background:var(--teal-deep);color:#d8e8e3;padding:60px 0 30px}
       <div class="loc-card featured reveal">
         <span class="loc-tag">Naperville</span>
         <h3>Sugar Milk Cafe Naperville</h3>
-        <div class="loc-line"><span class="loc-ico">&#128205;</span><span><strong>1250 W Ogden Ave</strong><br>Naperville, IL 60563</span></div>
-        <div class="loc-line"><span class="loc-ico">&#128336;</span><span>Open daily, <strong>8:00am to 6:00pm</strong></span></div>
-        <div class="loc-line"><span class="loc-ico">&#128222;</span><span><a href="tel:+16308573194" style="color:inherit"><strong>(630) 857-3194</strong></a></span></div>
+        <div class="loc-line"><span class="loc-lbl">Address</span><span><strong>1250 W Ogden Ave</strong><br>Naperville, IL 60563</span></div>
+        <div class="loc-line"><span class="loc-lbl">Hours</span><span>Open daily, <strong>8:00am to 6:00pm</strong></span></div>
+        <div class="loc-line"><span class="loc-lbl">Phone</span><span><a href="tel:+16308573194" style="color:inherit"><strong>(630) 857-3194</strong></a></span></div>
         <div class="loc-actions">
           <a class="btn btn-teal btn-sm" href="https://maps.google.com/?q=Sugar+Milk+Cafe,+1250+W+Ogden+Ave,+Naperville,+IL+60563" target="_blank" rel="noopener">Get Directions</a>
           <a class="btn btn-pink btn-sm" href="https://www.grubhub.com/restaurant/sugar-milk-cafe-1250-w-ogden-ave-naperville/9996968" target="_blank" rel="noopener">Order Delivery</a>
@@ -329,9 +330,9 @@ footer{background:var(--teal-deep);color:#d8e8e3;padding:60px 0 30px}
       <div class="loc-card reveal">
         <span class="loc-tag">Melrose Park</span>
         <h3>Sugar Milk Cafe Melrose Park</h3>
-        <div class="loc-line"><span class="loc-ico">&#128205;</span><span><strong>2219 W Lake St</strong><br>Melrose Park, IL 60160</span></div>
-        <div class="loc-line"><span class="loc-ico">&#128336;</span><span>Open daily, <strong>8:00am to 8:00pm</strong></span></div>
-        <div class="loc-line"><span class="loc-ico">&#128222;</span><span><a href="tel:+17087313872" style="color:inherit"><strong>(708) 731-3872</strong></a></span></div>
+        <div class="loc-line"><span class="loc-lbl">Address</span><span><strong>2219 W Lake St</strong><br>Melrose Park, IL 60160</span></div>
+        <div class="loc-line"><span class="loc-lbl">Hours</span><span>Open daily, <strong>8:00am to 8:00pm</strong></span></div>
+        <div class="loc-line"><span class="loc-lbl">Phone</span><span><a href="tel:+17087313872" style="color:inherit"><strong>(708) 731-3872</strong></a></span></div>
         <div class="loc-actions">
           <a class="btn btn-teal btn-sm" href="https://maps.google.com/?q=Sugar+Milk+Cafe,+2219+W+Lake+St,+Melrose+Park,+IL+60160" target="_blank" rel="noopener">Get Directions</a>
         </div>
@@ -351,10 +352,10 @@ footer{background:var(--teal-deep);color:#d8e8e3;padding:60px 0 30px}
         </div>
       </div>
       <div class="foot-social">
-        <a href="https://www.instagram.com/sugarmilkcafe/" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
-        <a href="https://www.facebook.com/sugarmilkcafe/" target="_blank" rel="noopener" aria-label="Facebook">FB</a>
-        <a href="https://m.yelp.com/biz/sugar-milk-cafe-naperville" target="_blank" rel="noopener" aria-label="Yelp">Yelp</a>
-        <a href="https://www.grubhub.com/restaurant/sugar-milk-cafe-1250-w-ogden-ave-naperville/9996968" target="_blank" rel="noopener" aria-label="Grubhub">GH</a>
+        <a href="https://www.instagram.com/sugarmilkcafe/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/sugarmilkcafe/" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://m.yelp.com/biz/sugar-milk-cafe-naperville" target="_blank" rel="noopener">Yelp</a>
+        <a href="https://www.grubhub.com/restaurant/sugar-milk-cafe-1250-w-ogden-ave-naperville/9996968" target="_blank" rel="noopener">Grubhub</a>
       </div>
     </div>
     <div class="foot-bottom">
